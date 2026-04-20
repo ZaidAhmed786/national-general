@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.0" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="144px" height="144px" viewBox="0 0 144 144" enable-background="new 0 0 144 144" xml:space="preserve">
+<polygon fill="#FFFFFF" points="89.47,59.12 89.47,62.37 119.92,62.37 119.92,95.31 112.41,95.31 112.41,104.91 102.82,95.31 
+	70.96,95.31 70.96,84.24 67.71,84.24 67.71,98.56 101.47,98.56 115.66,112.75 115.66,98.56 123.17,98.56 123.17,59.12 "/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="90.3936" y1="72.3779" x2="109.5088" y2="72.3779">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<rect x="90.39" y="71.38" fill="url(#SVGID_1_)" width="19.12" height="2"/>
+<linearGradient id="SVGID_00000170247051532841050140000015476279214998147990_" gradientUnits="userSpaceOnUse" x1="90.3936" y1="78.5977" x2="109.5088" y2="78.5977">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<rect x="90.39" y="77.6" fill="url(#SVGID_00000170247051532841050140000015476279214998147990_)" width="19.12" height="2"/>
+<linearGradient id="SVGID_00000098223363096922083250000018052260085692981142_" gradientUnits="userSpaceOnUse" x1="90.3936" y1="84.8184" x2="109.5088" y2="84.8184">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<rect x="90.39" y="83.82" fill="url(#SVGID_00000098223363096922083250000018052260085692981142_)" width="19.12" height="2"/>
+<g>
+	<polygon opacity="0.2" fill="#FFFFFF" points="89.47,37.57 22.16,37.57 22.16,84.24 31.83,84.24 31.83,99.58 47.17,84.24 
+		89.47,84.24 	"/>
+	<path fill="#FFFFFF" d="M30.21,103.5V85.87h-9.68V35.94H91.1v49.93H47.84L30.21,103.5z M23.78,82.62h9.68v13.04L46.5,82.62h41.35
+		V39.19H23.78V82.62z"/>
+</g>
+<linearGradient id="SVGID_00000046333154272616990730000009468044617216840354_" gradientUnits="userSpaceOnUse" x1="38.6678" y1="60.1333" x2="47.1634" y2="60.1333">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<circle fill="url(#SVGID_00000046333154272616990730000009468044617216840354_)" cx="42.92" cy="60.13" r="4.25"/>
+<linearGradient id="SVGID_00000168823264518467166570000017307820877413749141_" gradientUnits="userSpaceOnUse" x1="51.253" y1="60.1333" x2="59.7487" y2="60.1333">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<circle fill="url(#SVGID_00000168823264518467166570000017307820877413749141_)" cx="55.5" cy="60.13" r="4.25"/>
+<linearGradient id="SVGID_00000176759557136008867700000012411447538266892443_" gradientUnits="userSpaceOnUse" x1="63.8383" y1="60.1333" x2="72.3339" y2="60.1333">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<circle fill="url(#SVGID_00000176759557136008867700000012411447538266892443_)" cx="68.09" cy="60.13" r="4.25"/>
+</svg>

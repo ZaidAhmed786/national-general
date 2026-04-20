@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.0" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="144px" height="144px" viewBox="0 0 144 144" enable-background="new 0 0 144 144" xml:space="preserve">
+<polygon opacity="0.2" fill="#FFFFFF" points="56.17,79.8 70.3,75.14 79.28,82.96 77.95,97.59 56.61,103.16 "/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="55.0571" y1="96.0195" x2="67.2427" y2="96.0195">
+	<stop  offset="0" style="stop-color:#FFDCA8"/>
+	<stop  offset="1" style="stop-color:#FCBA63"/>
+</linearGradient>
+<polygon fill="url(#SVGID_1_)" points="56.61,103.16 55.06,101.9 65.69,88.88 67.24,90.14 "/>
+<linearGradient id="SVGID_00000000185206448872885320000002738890888356871832_" gradientUnits="userSpaceOnUse" x1="29.9346" y1="105.4536" x2="50.8145" y2="105.4536">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<path fill="url(#SVGID_00000000185206448872885320000002738890888356871832_)" d="M36.73,108.08c-3.37,0-6.59-1.64-6.79-1.75
+	l0.92-1.77c0.06,0.03,6.47,3.29,9.58,0.18c3.37-3.37,8.26-1.55,10.37-0.12l-1.12,1.65c-0.19-0.13-4.79-3.16-7.84-0.12
+	C40.4,107.61,38.54,108.08,36.73,108.08z"/>
+<linearGradient id="SVGID_00000008853461925503878720000003730220941378679951_" gradientUnits="userSpaceOnUse" x1="64.5809" y1="88.0896" x2="70.7602" y2="88.0896">
+	<stop  offset="0" style="stop-color:#FCBA63"/>
+	<stop  offset="1" style="stop-color:#FFDCA8"/>
+</linearGradient>
+<circle fill="url(#SVGID_00000008853461925503878720000003730220941378679951_)" cx="67.67" cy="88.09" r="3.09"/>
+<path fill="#FFFFFF" d="M86.18,82.17l28.38-33l-2.46-2.12L85.84,77.58l-11.05-9.5l26.26-30.53l-2.46-2.12l-28.37,33l2.16,1.86
+	l-3.35,3.94l-14.37,4.13l-0.69,26.45l25.6-6.07l1.17-14.54l3.31-3.89L86.18,82.17z M57.31,100.67l0.51-19.85l12.65-3.64l7.07,6.01
+	L76.5,96.13L57.31,100.67z M79.51,80.61l-6.77-5.75l2.01-2.36l6.77,5.75L79.51,80.61z"/>
+</svg>
